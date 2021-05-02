@@ -1,1 +1,1 @@
-`[Visit Radio Global](https://www.radioglobal.ga/)`
+[Visit Radio Global](https://www.radioglobal.ga/)
